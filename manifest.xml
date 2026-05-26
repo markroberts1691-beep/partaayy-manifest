@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest project="partaayy-productions" version="1" date="2026-05-24">
+  <!--
+    Partaayy Productions — Sub-project Manifest
+    Every AI session reads this file before touching any sub-project repo.
+    See STANDARDS.md for development rules.
+  -->
+
+  <!-- Sub-projects: id matches spec name, collection matches Zilliz collection -->
+  <subproject
+    id="hud_development"
+    collection="mark_hud_development"
+    repo="https://github.com/markroberts1691-beep/partaayy-hud"
+    description="Second Life club finder HUD platform — NestJS backend, React HUD frontend, admin panel, LSL scripts"
+  />
+  <subproject
+    id="events_management"
+    collection="mark_events_management"
+    repo="https://github.com/markroberts1691-beep/partaayy-events"
+    description="Event management, scheduling, and tracking for Second Life clubs"
+  />
+  <subproject
+    id="club_clothing"
+    collection="mark_club_clothing"
+    repo="https://github.com/markroberts1691-beep/partaayy-clothing"
+    description="Partaayy-certified club clothing catalog for Second Life"
+  />
+  <subproject
+    id="dj_gear_audio_lighting"
+    collection="mark_dj_gear_audio_lighting"
+    repo="https://github.com/markroberts1691-beep/partaayy-djgear"
+    description="Partaayy-certified DJ gear, audio equipment, and lighting products"
+  />
+  <subproject
+    id="billboard_panels"
+    collection="mark_billboard_panels"
+    repo="https://github.com/markroberts1691-beep/partaayy-billboards"
+    description="Partaayy Productions marketing billboard panels for Second Life in-world advertising"
+  />
+  <subproject
+    id="partaayy_website"
+    collection="mark_partaayy_website"
+    repo="https://github.com/markroberts1691-beep/partaayy-web-site"
+    description="Partaayy Productions public-facing website — marketing, landing pages, and brand content"
+  />
+  <subproject
+    id="role_management"
+    collection="mark_role_management"
+    repo="https://github.com/markroberts1691-beep/partaayy-roles"
+    description="Role and permission management for Second Life clubs and staff"
+  />
+  <subproject
+    id="live_set_calendar"
+    collection="mark_live_set_calendar"
+    repo="https://github.com/markroberts1691-beep/partaayy-calendar"
+    description="Live set calendar — DJ and performer scheduling for Second Life clubs"
+  />
+
+  <!-- Agent correction log — never mixed with project docs -->
+  <collection
+    id="chunk_review"
+    collection="mark_chunk_review"
+    description="Chunk Review Agent correction log — stores all human edits to AI-generated chunks"
+  />
+
+  <!-- Embedding model -->
+  <embedding model="text-embedding-ada-002" dimensions="1536" provider="openai"/>
+</manifest>
